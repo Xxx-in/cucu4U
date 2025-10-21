@@ -22,7 +22,7 @@ export class AIPromptComponent {
   generateImage(): void {
     // Simulate API call delay
     setTimeout(() => {
-      this.generatedGreetingsImage = '/images/generated-Greetings.png';
+      this.generatedGreetingsImage = '/src/assets/images/generated-Greetings.png';
       this.imageGenerated = true;
     }, 1000);
   }

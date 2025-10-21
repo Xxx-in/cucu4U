@@ -27,7 +27,7 @@ export class ChatroomComponent implements OnInit {
   ngOnInit(): void {
     this.route.paramMap.subscribe(params => {
       this.elderName = params.get('elderName') || 'Elder';
-      this.greetingsImg = decodeURIComponent(params.get('greetingsImg') || '/images/no-greetings.png');
+      this.greetingsImg = decodeURIComponent(params.get('greetingsImg') || '/src/assets/images/no-greetings.png');
     });
   }
 

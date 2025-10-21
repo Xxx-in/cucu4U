@@ -1909,7 +1909,7 @@ export class GreetingsFeedComponent implements OnInit {
     </div>
     <div id="replyMessageContainer" *ngIf="hasReplied" class="chat-message reply">
       <p>You replied with a Greetings!</p>
-      <img src="images/images/img_4.webp" alt="Your Reply Greetings" class="Greetings-image" />
+      <img src="images/src/assets/images/img_4.webp" alt="Your Reply Greetings" class="Greetings-image" />
     </div>
   </div>
 

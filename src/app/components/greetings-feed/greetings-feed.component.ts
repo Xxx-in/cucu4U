@@ -9,9 +9,9 @@ import { Location } from '@angular/common';
 })
 export class GreetingsFeedComponent implements OnInit {
   feedGreetings: { img: string; elder: string; message: string; }[] = [
-    { img: '/images/grandma-lily.png', elder: 'Grandma Lily', message: 'Wishing you a beautiful day!' },
-    { img: '/images/uncle-ben.png', elder: 'Uncle Ben', message: 'Good morning, sunshine!' },
-    { img: '/images/auntie-may.png', elder: 'Auntie May', message: 'Sending love and warmth.' },
+    { img: '/src/assets/images/grandma-lily.png', elder: 'Grandma Lily', message: 'Wishing you a beautiful day!' },
+    { img: '/src/assets/images/uncle-ben.png', elder: 'Uncle Ben', message: 'Good morning, sunshine!' },
+    { img: '/src/assets/images/auntie-may.png', elder: 'Auntie May', message: 'Sending love and warmth.' },
   ];
   currentGreetingsIndex: number = 0;
 

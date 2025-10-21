@@ -20,7 +20,7 @@ export class AIReplyPromptComponent {
   generateAndSendReply(): void {
     alert('Simulating generating and sending reply!');
     // Navigate back to chatroom and pass a state to indicate reply was made
-    this.router.navigate(['/chatroom', 'Auntie May', encodeURIComponent('/images/auntie-may.png')], 
+    this.router.navigate(['/chatroom', 'Auntie May', encodeURIComponent('/src/assets/images/auntie-may.png')], 
       { state: { replied: true } }
     );
     this.replyPromptText = ''; // Clear prompt
