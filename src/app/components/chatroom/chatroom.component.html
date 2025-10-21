@@ -1,0 +1,26 @@
+<div class="screen chatroom-screen">
+  <div class="header">
+    <button class="icon-button" (click)="goBack()" title="Go Back"><i class="arrow-left"></i></button>
+    <span>Chat with {{ elderName }}</span>
+    <div></div> <!-- Placeholder for right alignment -->
+  </div>
+
+  <div class="chat-messages">
+    <div class="chat-message sender">
+      <p>{{ elderName }} sent you a Blessings!</p>
+      <img [src]="greetingsImg" alt="Original Blessings" class="Blessings-image">
+    </div>
+  <div id="replyMessageContainer" *ngIf="hasReplied" class="chat-message reply">
+    <p>You replied with a Blessings!</p>
+    <img src="/images/img_3.jpg" alt="Your Reply Blessings" class="Blessings-image">
+  </div>
+  </div>
+
+  <div id="rewardDisplay" *ngIf="hasReplied" class="reward-message">
+    You receive love from {{ elderName }}! (+$$$)
+  </div>
+
+  <div class="bottom-action">
+    <button class="btn-primary" (click)="replyWithGreetings()">Reply with Blessings</button>
+  </div>
+</div>

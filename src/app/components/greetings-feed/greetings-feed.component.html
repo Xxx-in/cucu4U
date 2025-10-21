@@ -1,0 +1,30 @@
+<div class="screen feed-screen">
+  <div class="header">
+    <button class="icon-button" (click)="goBack()" title="Go Back"><i class="arrow-left"></i></button>
+    <span style="font-size: 1.5em; font-weight: bold;">Choose a Blessings</span>
+    <div class="avatar-icon">👵</div>
+  </div>
+
+  <div class="card-stack">
+    <div class="Blessings-card">
+      <span class="card-text">Blessings from {{ currentElderName }}</span>
+      <img [src]="currentFeedGreetingsImage" alt="Blessings" class="Blessings-image">
+      <p class="card-message">{{ currentGreetingsMessage }}</p>
+    </div>
+  </div>
+
+  <div class="swipe-actions">
+    <button class="action-icon-button red" (click)="swipeLeft()" title="Skip Blessings">
+      <i class="broken-heart">💔</i>
+    </button>
+    <button class="action-icon-button purple" (click)="swipeRight()" title="Accept Blessings">
+      <i class="heart">❤️</i>
+    </button>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-icon" title="Favorites"><i class="heart-outline">♡</i></button>
+    <button class="nav-icon" title="Messages"><i class="chat-bubble">💬</i></button>
+    <button class="nav-icon" title="Settings"><i class="settings-outline">⚙️</i></button>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+<div class="screen ai-prompt-screen">
+  <div class="header">
+    <button title="Back" class="icon-button" (click)="goBack()"><i class="arrow-left"></i></button>
+    <span>Create a New Blessings</span>
+    <div></div> <!-- Placeholder for right alignment -->
+  </div>
+
+  <div class="content-wrapper">
+    <div class="input-area" *ngIf="!imageGenerated">
+        <textarea [(ngModel)]="promptText" placeholder="I want to generate a Blessings image with the wordings below: ..."></textarea>
+        <button class="btn-secondary" (click)="simulateVoiceInput()">Voice Input (Simulated)</button>
+        <button class="btn-primary mt-4" (click)="generateImage()">Generate Image</button>
+    </div>
+
+    <div class="generated-display" *ngIf="imageGenerated">
+        <p>Your generated Blessings:</p>
+        <img [src]="generatedGreetingsImage" alt="Generated Blessings" class="Blessings-image">
+        <button class="btn-primary" (click)="addLoveAndShare()">Add Love & Share</button>
+    </div>
+  </div>
+
+  <button class="btn-back" (click)="goBack()">Back to Dashboard</button>
+</div>

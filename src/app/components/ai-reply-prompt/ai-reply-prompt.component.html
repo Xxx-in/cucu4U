@@ -1,0 +1,17 @@
+<div class="screen ai-reply-prompt-screen">
+  <div class="header">
+    <button class="icon-button" (click)="goBack()" title="Go Back"><i class="arrow-left"></i></button>
+    <span>Create a Reply Blessings</span>
+    <div></div> <!-- Placeholder for right alignment -->
+  </div>
+
+  <div class="content-wrapper">
+    <div class="input-area">
+      <textarea [(ngModel)]="replyPromptText" placeholder="I want to reply with a Blessing: ..."></textarea>
+      <button class="btn-secondary" (click)="simulateVoiceInput()">Voice Input</button>
+      <button class="btn-primary mt-4" (click)="generateAndSendReply()">Generate 🌟blessing🌟</button>
+    </div>
+  </div>
+
+  <button class="btn-back" (click)="goBack()">Back to Chat</button>
+</div>

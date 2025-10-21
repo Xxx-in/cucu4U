@@ -1,0 +1,33 @@
+<div class="screen dashboard-screen">
+  <div class="header">
+    <button title="Back to Main" class="icon-button" (click)="goBack()"><i class="arrow-left"></i></button>
+    <span>Our Blessings App</span>
+    <button title="Search" class="icon-button"><i class="search-icon"></i></button>
+  </div>
+
+  <div class="dashboard-grid">
+    <button class="grid-item green" (click)="goToGenerateGreetings()">
+      <i class="icon-generate"></i>
+      <span>Generate Blessings</span>
+    </button>
+    <button class="grid-item purple" (click)="goToViewMyGreetings()">
+      <i class="icon-my-Blessings"></i>
+      <span>View My Blessings</span>
+    </button>
+    <button class="grid-item orange" (click)="goToIncomingGreetings()">
+      <i class="icon-incoming"></i>
+      <span>View Incoming Blessings</span>
+    </button>
+    <button class="grid-item blue">
+      <i class="icon-info"></i>
+      <span>App Info</span>
+    </button>
+  </div>
+
+  <div class="bottom-action">
+    <button class="btn-secondary">
+      <i class="icon-settings"></i>
+      <span>Settings</span>
+    </button>
+  </div>
+</div>
